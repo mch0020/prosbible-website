@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prosbible.org/sitemap.xml
+Sitemap: http://prosbible.org/sitemap.xml
