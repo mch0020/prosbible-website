@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found</title>
+<script>
+// A hard refresh inside the private preview lands here; send it back in.
+if (/^\/preview\/.+\.html$/.test(location.pathname)) location.replace('/preview/?to=' + location.pathname.slice(9));
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F1ECE3;color:#111D35;font:17px/1.7 -apple-system,"Segoe UI","Noto Sans KR",sans-serif;text-align:center}a{color:inherit}</style>
+</head>
+<body><p>페이지를 찾을 수 없습니다. / Page not found.<br><a href="/">prosbible.org</a></p></body>
+</html>
